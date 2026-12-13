@@ -2,6 +2,12 @@
 
 An AI agent that predicts industrial equipment failures and **automatically raises maintenance incidents in ServiceNow**, connecting machine learning to the enterprise workflow where maintenance teams actually work.
 
+![Fleet overview](Fleet%20Overview.png)
+
+| Machine diagnosis | Model performance |
+|---|---|
+| ![Machine diagnosis](Machine%20Diagnosis.png) | ![Model performance](Model%20Performance.png) |
+
 ## Why
 In asset-heavy industries (oil & gas, utilities, manufacturing), unplanned equipment failure is expensive and unsafe. Predictive models alone are not enough: the insight has to reach the maintenance team inside their system of record. This project closes that loop:
 
